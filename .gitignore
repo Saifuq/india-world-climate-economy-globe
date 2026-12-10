@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules
+.next
+out
+dist
+coverage
+.test-out
+.vercel
+
+# TypeScript incremental cache
+*.tsbuildinfo
+
+# Environment secrets (keep .env.example committed)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
