@@ -1,71 +1,51 @@
-# India & World Climate, Economy, Resources & Prediction Globe
-
-An interactive 3D geospatial operations, climate intelligence, and economic forecasting platform built by **Mohammed Saifuddin Farooqui** (Electronics Engineering Graduate · [Portfolio](https://saifuddin.carrd.co/) · [LinkedIn](https://www.linkedin.com/in/mohammed-saifuddin-farooqui) · [X](https://x.com/saifuddin_100)).
-
-Companion Macroeconomic & Financial Implementation Project: **[Saif-Finance-System](https://saifuq.github.io/Saif-Finance-System/)**
-
+# [India & World Climate, Economy, Resources & Prediction Globe](https://india-world-climate-economy-globe.vercel.app/)
+**Live Website:** **[https://india-world-climate-economy-globe.vercel.app/](https://india-world-climate-economy-globe.vercel.app/)**  
+**Macroeconomic & Finance Companion:** **[Saif-Finance-System](https://saifuq.github.io/Saif-Finance-System/)**
+Built by **Mohammed Saifuddin Farooqui** (Electronics Engineering Graduate · [Portfolio](https://saifuddin.carrd.co/) · [LinkedIn](https://www.linkedin.com/in/mohammed-saifuddin-farooqui) · [X](https://x.com/saifuddin_100))
+I built this platform to stop jumping across separate tabs for weather radar, Indian satellite frames, freight corridors, threat alerts, and state GDP numbers. Coming from an **Electronics Engineering** background, I structured it like a clean signal chain: acquire live public telemetry, filter noise, run practical forecast math, and display decision-ready answers on one interactive 3D globe.
 ---
-
 ## Core Capabilities
-
-- **Interactive 3D India & World Globe (`MapLibre GL JS v5`)**: Full-viewport `projection: globe` workspace on a clean white editorial UI with zero-watermark OpenFreeMap Positron vector maps, Esri World Topo Relief, Esri World Imagery, and HiDPI HTML5 wind streamlines (`WindOverlayCanvas`).
-- **Surveillance & Live Broadcasts**:
-  - **City CCTV Live Server (`/api/cctv`)**: Aggregates `61,684`-node network benchmarks with live London TfL JamCam feeds, Singapore LTA highway cameras, and 10 India Smart City telemetry nodes.
-  - **YouTube Live from India (`/api/india-live-tv`)**: Resolves live embeddable broadcasts across DD India, DD News India, Sansad TV, Business Today TV, NDTV Profit, NDTV 24x7, WION Global, India Today, and ISRO Official.
+- **3D India & World Globe (`MapLibre GL JS v5`)**: Full-screen `projection: globe` workspace on clean white paper using zero-watermark OpenFreeMap vector maps, Esri Relief & Satellite themes, `SGP4` satellite orbits, and a HiDPI canvas wind streamline layer across `32` Indian hubs and `12` global cities.
+- **Surveillance & India Live TV**:
+  - **City CCTV Live (`/api/cctv`)**: Combines a `61,684`-node network benchmark with live TfL JamCam (London), Singapore LTA highway snapshots, and `10` India Smart City nodes.
+  - **YouTube Live from India (`/api/india-live-tv`)**: Streams live Indian broadcasts across `DD India`, `DD News`, `Sansad TV`, `Business Today`, `NDTV Profit`, `NDTV 24x7`, `WION`, `India Today`, and `ISRO`.
 - **Threats, Nuclear & Global Intelligence**:
-  - `64` mapped nuclear facilities (`NUCLEAR_FACILITIES`)
-  - Up to `600` live geolocated GDELT v2 events (`/api/gdelt`)
-  - `47` live alert pins aggregating GDACS RSS, USGS M4.5+ earthquakes, and NASA EONET hazards (`/api/alerts`)
-- **Macroeconomics, Resources & Transport Simulation**:
-  - All 36 Indian States/UTs matched 1-to-1 with GeoJSON boundaries (GSDP, real growth rate, per-capita income, clean power GW, NITI SDG score) plus global hubs (`/api/world`)
-  - `14` deepwater ports (`1,250+` MMT), critical mineral & crop belts (`Reasi Lithium`, `Singhbhum`, `Bailadila`, `KG-D6`), HSR/Expressway corridors, and an interactive **Expressway Truck vs DFC Rail Freight Cost & CO2 Simulator**
-  - Macroeconomic theory and financial execution architecture linked to [Saif-Finance-System](https://saifuq.github.io/Saif-Finance-System/)
-- **Production Prediction, Scenario Stress Simulator & Executive Reporting**:
-  - Live `6h / 12h / 24h` forecasting (`/api/predict`) for solar capacity index, renewable MWh output, monsoon runoff risk, port gust vulnerability, and heat stress
-  - Interactive **Scenario Stress Simulator** modeling silicon PV thermal derating (`-0.42%/°C`), monsoon surges, and maritime delays
-  - **One-Click Exports**: Export auditable CSV operations sheets, structured JSON briefings, and print-ready PDF briefs
-
+  - `64` tracked nuclear facilities, up to `600` live `GDELT v2` ZIP-parsed events (`/api/gdelt`), and `47` merged `GDACS`, `USGS` M4.5+, and `NASA EONET` alert pins (`/api/alerts`).
+- **Economy, Resources & Transport Simulation**:
+  - All `36` Indian States & UTs mapped 1-to-1 (`GSDP`, real growth %, per-capita income, clean GW, SDG), `14` deepwater ports (`1,250+` MMT), critical mineral belts (`Reasi Lithium`, `Singhbhum`, `Bailadila`, `KG-D6`), HSR/Expressways, and a live **Expressway Truck vs DFC Rail Freight Cost & CO2 Simulator**.
+  - Economic logic and financial modeling connected to **[Saif-Finance-System](https://saifuq.github.io/Saif-Finance-System/)**.
+- **Prediction, Stress Simulator & Industry Reporting**:
+  - Live `6h / 12h / 24h` production & hazard forecasting (`/api/predict`), interactive **Scenario Stress Simulator** (modeling silicon PV thermal derating at `-0.42%/°C`), automated threshold alerting, per-API latency diagnostics, and one-click **CSV / JSON / Print PDF** exports.
 ---
-
 ## Live API Routes
-
 | Endpoint | Source Feeds | Purpose |
 | --- | --- | --- |
-| `/api/health` | Internal | Uptime & deployment readiness probe |
-| `/api/climate` | Open-Meteo Forecast + Air Quality | 32 Indian hub telemetry & 48h hourly arrays |
-| `/api/world` | Open-Meteo + USGS + NASA EONET | 12 global hubs + global seismic/hazard layer |
-| `/api/satellites` | CelesTrak OMM + `satellite.js` | Live SGP4 orbital positions (INSAT, EOS, Cartosat, ISS) |
-| `/api/sat-imagery` | IMD `mausam.imd.gov.in` + NASA GIBS | INSAT-3D/3DR IR1, VIS, WV, CTBT & VIIRS optical imagery |
+| `/api/health` | Internal | Uptime and deployment readiness check |
+| `/api/climate` | Open-Meteo Weather + Air Quality | `32` Indian hub telemetry & `48h` hourly arrays |
+| `/api/world` | Open-Meteo + USGS + NASA EONET | `12` global hubs + global seismic/hazard layer |
+| `/api/satellites` | CelesTrak OMM + `satellite.js` | Live SGP4 orbital positions (`INSAT`, `EOS-06`, `Cartosat-3`, `ISS`) |
+| `/api/sat-imagery` | IMD `mausam.imd.gov.in` + NASA GIBS | `INSAT-3D/3DR` IR1, VIS, WV & VIIRS optical imagery |
 | `/api/cctv` | TfL JamCam + Singapore LTA + India nodes | Live traffic snapshots + allowlisted image proxy |
-| `/api/india-live-tv` | Official Indian YouTube Live streams | Embeddable live video IDs & broadcast titles |
-| `/api/gdelt` | GDELT v2 `lastupdate.txt` ZIP | Live parsed geolocated geopolitical events |
+| `/api/india-live-tv` | Official Indian YouTube Live streams | Live embeddable stream video IDs & channel metadata |
+| `/api/gdelt` | GDELT v2 `lastupdate.txt` ZIP | Live deduplicated geocoded event stream |
 | `/api/alerts` | GDACS + USGS + NASA EONET | Unified live multi-agency alert pins |
-| `/api/news` | Indian Economy & Climate RSS feeds | Geoparsed regional headlines |
-| `/api/predict` | Quantitative meteorology + state data | Short-term solar, flood, port & heat prediction |
-
+| `/api/news` | Indian economy & climate RSS | Geoparsed regional news pins |
+| `/api/predict` | Quantitative meteorology + state data | Short-term solar, flood runoff, port & heat forecasts |
 ---
-
 ## Running Locally
-
 ```bash
 npm install
-cp .env.example .env.local   # Optional: only needed if adding NEXT_PUBLIC_SITE_URL or GEMINI_API_KEY
+cp .env.example .env.local   # Optional: runs 100% live with zero API keys required
 npm run dev
 ```
-
-Open `http://localhost:3000` (or jump directly to the 3D Globe view via `http://localhost:3000/india-climate-economy-development-platform`).
-
+Open `http://localhost:3000` (or `http://localhost:3000/india-climate-economy-development-platform` to jump directly into the 3D Globe).
 ---
-
 ## Verification & Quality Checks
-
 ```bash
 npm run typecheck
 npm run lint
 npm test
 npm run build
 ```
-
 ---
-
-**Built by Mohammed Saifuddin Farooqui** · [Portfolio](https://saifuddin.carrd.co/) · [LinkedIn](https://www.linkedin.com/in/mohammed-saifuddin-farooqui) · [X](https://x.com/saifuddin_100) · [Saif-Finance-System](https://saifuq.github.io/Saif-Finance-System/)
+**Built by Mohammed Saifuddin Farooqui** · [Live Website](https://india-world-climate-economy-globe.vercel.app/) · [Saif-Finance-System](https://saifuq.github.io/Saif-Finance-System/) · [Portfolio](https://saifuddin.carrd.co/) · [LinkedIn](https://www.linkedin.com/in/mohammed-saifuddin-farooqui) · [X](https://x.com/saifuddin_100)
